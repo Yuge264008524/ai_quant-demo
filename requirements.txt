@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+baostock
+yfinance
+openai
